@@ -125,6 +125,16 @@ Download from the
 [latest release](https://github.com/sudharamachandranrajeev/arogya-swasthya-personal-health/releases/latest).
 Pick the file for your device:
 
+**Arch Linux and Omarchy: one command to install or update.** Paste it in a terminal (on Omarchy: `Super + Enter`):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/sudharamachandranrajeev/arogya-swasthya-personal-health/main/install-linux.sh | bash
+```
+
+It downloads the newest package, checks it (SHA-256) and installs it with `pacman` (asks for your
+password). **To update, run the same line again**; your data is kept. To remove it: add
+`| bash -s -- --uninstall`. To read it first: [install-linux.sh](install-linux.sh).
+
 | Device | File | How to install |
 | --- | --- | --- |
 | Windows 10 or 11 | `Arogya.Swasthya_<version>_x64-setup.exe` | Run it. No admin rights needed. |
